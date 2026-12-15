@@ -4,9 +4,9 @@ Community HTTP adapter for [codecompanion.nvim](https://github.com/olimorris/cod
 
 ## Features
 
-- **Uniform 1,048,576-token context window** across all 6 GA models (`qwen/qwen4-35b-a3b-uncensored`, `deepseek/deepseek-v4.1-flash-uncensored`, `deepseek/deepseek-v4.1-flash-uncensored-fast`, `zai-org/glm-5.3-flash-uncensored`, `zai-org/glm-5.3-uncensored`, `moonshotai/kimi-k3.1-pro-uncensored`) plus `bf16/auto`.
+- **Uniform 1,048,576-token context window** across all 7 open-weight models (`deepseek/deepseek-v4.1-flash-uncensored` 1214, `deepseek/deepseek-v4.1-flash-uncensored-fast`, `bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw`, `qwen/qwen4-35b-a3b-uncensored`, `zai-org/glm-5.3-flash-uncensored`, `zai-org/glm-5.3-uncensored`, `moonshotai/kimi-k3.1-pro-uncensored`) plus `bf16/auto*` smart routers.
 - **Zero Data Retention**: prompts, diffs, and completions are never logged or used for training.
-- **Native tool calling & `reasoning_effort`** (`none`, `low`, `medium`, `high`, `max`).
+- **Native parallel tool calling & 6-level `reasoning_effort`** (`off`, `low`, `medium`, `high`, `xhigh`, `max`).
 
 ## Installation (lazy.nvim)
 
