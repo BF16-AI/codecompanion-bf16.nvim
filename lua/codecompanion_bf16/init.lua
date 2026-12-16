@@ -10,11 +10,7 @@ local DEFAULT_MODELS = {
     opts = { can_reason = true, can_use_tools = true, has_vision = true },
   },
   ["deepseek/deepseek-v4.1-flash-uncensored-fast"] = {
-    formatted_name = "DeepSeek V4.1 Flash (Uncensored Fast · 1M)",
-    opts = { can_reason = true, can_use_tools = true, has_vision = true },
-  },
-  ["bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw"] = {
-    formatted_name = "DeepSeek V4.1 Flash 1017 EXL3 2.5bpw (bf16 · 1M)",
+    formatted_name = "DeepSeek V4.1 Flash 1214 Fast (Uncensored · 1M · ~200+ tok/s)",
     opts = { can_reason = true, can_use_tools = true, has_vision = true },
   },
   ["qwen/qwen4-35b-a3b-uncensored"] = {
