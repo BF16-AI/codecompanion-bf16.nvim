@@ -25,6 +25,10 @@ local DEFAULT_MODELS = {
     formatted_name = "GLM-5.3 Flagship (Uncensored · 1M)",
     opts = { can_reason = true, can_use_tools = true, has_vision = false },
   },
+  ["zai-org/glm-5.4-uncensored"] = {
+    formatted_name = "GLM-5.4 (Uncensored · 1M)",
+    opts = { can_reason = true, can_use_tools = true, has_vision = true },
+  },
   ["moonshotai/kimi-k3.1-pro-uncensored"] = {
     formatted_name = "Kimi K3.1 Pro (Uncensored · 1M)",
     opts = { can_reason = true, can_use_tools = true, has_vision = true },

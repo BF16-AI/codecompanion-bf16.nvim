@@ -4,9 +4,9 @@ Community HTTP adapter for [codecompanion.nvim](https://github.com/olimorris/cod
 
 ## Features
 
-- **Uniform 1,048,576-token context window** across all 6 open-weight models (`deepseek/deepseek-v4.1-flash-uncensored` 1214, `deepseek/deepseek-v4.1-flash-uncensored-fast` 1214 Fast, `qwen/qwen4-35b-a3b-uncensored`, `zai-org/glm-5.3-flash-uncensored`, `zai-org/glm-5.3-uncensored`, `moonshotai/kimi-k3.1-pro-uncensored`) plus `bf16/auto*` smart routers.
+- **Uniform 1,048,576-token context window** across all 7 open-weight models (`deepseek/deepseek-v4.1-flash-uncensored` 1214, `deepseek/deepseek-v4.1-flash-uncensored-fast` 1214 Fast, `qwen/qwen4-35b-a3b-uncensored`, `zai-org/glm-5.3-flash-uncensored`, `zai-org/glm-5.3-uncensored`, `zai-org/glm-5.4-uncensored` (slower output than GLM-5.3), `moonshotai/kimi-k3.1-pro-uncensored`) plus `bf16/auto*` smart routers.
 - **Zero Data Retention**: prompts, diffs, and completions are never logged or used for training.
-- **Native parallel tool calling & 6-level `reasoning_effort`** (`off`, `low`, `medium`, `high`, `xhigh`, `max`).
+- **Native parallel tool calling & 6-level `reasoning_effort`** (`off`, `low`, `medium`, `high`, `xhigh`, `max`). GLM-5.4 has three levels: `low` (default), `high` and `max`.
 
 ## Installation (lazy.nvim)
 
